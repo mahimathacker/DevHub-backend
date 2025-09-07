@@ -1,0 +1,2 @@
+ALTER TABLE "learning_resources" ALTER COLUMN "id" SET DATA TYPE bigint;--> statement-breakpoint
+ALTER TABLE "learning_resources" ALTER COLUMN "id" SET DEFAULT nextval('learning_resources_id_sequence');

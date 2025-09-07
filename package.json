@@ -1,0 +1,53 @@
+{
+  "name": "blockchainhq-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "db:generate": "npx drizzle-kit generate",
+    "db:migrate": "npx drizzle-kit migrate",
+    "dev": "export NODE_OPTIONS='--max-old-space-size=4096 --openssl-legacy-provider' && nodemon --watch src --ext ts --exec ts-node src/index.ts",
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/cookie-parser": "^1.4.8",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.13.4",
+    "@types/node-cron": "^3.0.11",
+    "eslint": "^9.18.0",
+    "globals": "^15.14.0",
+    "nodemon": "^3.1.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.21.0",
+    "vitest": "^3.0.5"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.824.0",
+    "@aws-sdk/lib-storage": "^3.824.0",
+    "@supabase/ssr": "^0.5.1",
+    "@supabase/supabase-js": "^2.49.4",
+    "body-parser": "^1.20.3",
+    "cookie": "^1.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "drizzle-kit": "^0.30.2",
+    "drizzle-orm": "^0.38.4",
+    "express": "^4.21.2",
+    "googleapis": "^148.0.0",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.0",
+    "node-cron": "^3.0.3",
+    "pg": "^8.13.1",
+    "postgres": "^3.4.5",
+    "zod": "^3.24.1"
+  }
+}

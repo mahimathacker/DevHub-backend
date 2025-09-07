@@ -1,0 +1,1 @@
+ALTER TABLE "learning_resources" DROP CONSTRAINT "learning_resources_url_unique";

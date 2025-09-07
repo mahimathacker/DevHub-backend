@@ -1,0 +1,45 @@
+name: Deploy to Development Server
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    # Step 1: Checkout the repository
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    # Step 2: Set up Node.js
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: 18
+
+    # Step 3: Install dependencies
+    - name: Install dependencies
+      run: npm install
+
+    # Step 4: Build the project (compile TypeScript to JavaScript)
+    - name: Build project
+      run: npm run build
+
+    # Step 5: Deploy to VPS
+    - name: Deploy to VPS
+      uses: appleboy/ssh-action@v0.1.4
+      with:
+        host: ${{ secrets.VPS_HOST }}
+        username: ${{ secrets.VPS_USER }}
+        key: ${{ secrets.VPS_KEY }}
+        port: 22
+        script: |
+          cd /root/projects/blockchain-hq-backend
+          git remote set-url origin git@github.com:CodeCrunch-Techlabs/blockchain-hq-backend.git
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/blockchain_repo_key -o StrictHostKeyChecking=no"
+          git pull origin develop
+          npm install
+          npm run build
+          pm2 restart blockchain-hq-backend

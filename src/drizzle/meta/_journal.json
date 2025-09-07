@@ -1,0 +1,132 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1738683203099,
+      "tag": "0002_natural_pestilence",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1740978197526,
+      "tag": "0003_common_kang",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1741357287027,
+      "tag": "0004_plain_boom_boom",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1741768013149,
+      "tag": "0007_even_gabe_jones",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1741773399676,
+      "tag": "0008_funny_iron_monger",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1741869036072,
+      "tag": "0009_lying_mister_sinister",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1745930213397,
+      "tag": "0010_legal_betty_ross",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1745932148248,
+      "tag": "0011_stiff_lucky_pierre",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1746013010512,
+      "tag": "0012_fancy_loners",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1746024319064,
+      "tag": "0013_clear_robbie_robertson",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1746025957464,
+      "tag": "0014_worthless_exiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1746026127562,
+      "tag": "0015_oval_miracleman",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1746273072471,
+      "tag": "0016_careless_karen_page",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1749117053569,
+      "tag": "0017_neat_ego",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1749117117619,
+      "tag": "0018_colossal_swordsman",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1749378358866,
+      "tag": "0019_clean_wallflower",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1749444030611,
+      "tag": "0020_polite_brother_voodoo",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1751618656581,
+      "tag": "0021_mean_doomsday",
+      "breakpoints": true
+    }
+  ]
+}

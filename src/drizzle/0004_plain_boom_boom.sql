@@ -1,0 +1,1 @@
+ALTER TABLE "hackathon_blockchain" ADD COLUMN "extended_date" timestamp with time zone;
